@@ -1,0 +1,5 @@
+{"query": "person playing basketball", "expected_clips": [], "modality": "visual", "description": "Test visual search for basketball content"}
+{"query": "someone says hello", "expected_clips": [], "modality": "text", "description": "Test text search for greeting"}
+{"query": "music in the background", "expected_clips": [], "modality": "audio", "description": "Test audio search for music"}
+{"query": "person talking about technology", "expected_clips": [], "modality": "multimodal", "description": "Test multimodal search combining speech and visual context"}
+{"query": "outdoor scene with trees", "expected_clips": [], "modality": "visual", "description": "Test visual search for nature scenes"}
